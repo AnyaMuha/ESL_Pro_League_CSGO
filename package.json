@@ -1,0 +1,19 @@
+{
+  "name": "esl_pro",
+  "version": "1.0.0",
+  "description": "independent work on the finished layout",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Ana",
+  "license": "ISC",
+  "devDependencies": {
+    "sass-embedded": "^1.91.0",
+    "vite": "^7.1.4"
+  },
+  "dependencies": {
+    "postcss-pxtorem": "^6.1.0",
+    "swiper": "^11.2.10"
+  }
+}

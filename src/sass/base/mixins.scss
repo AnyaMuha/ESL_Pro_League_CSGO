@@ -1,0 +1,14 @@
+@use "/src/sass/base/variables.scss" as *;
+
+@mixin button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+  border: 2px solid $yellow;
+  background-color: transparent;
+  color: $white;
+  cursor: pointer;
+}
