@@ -1,0 +1,97 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.results {
+  padding: 142px 0 50px;
+
+  &__subtitle {
+    color: $white;
+    font-size: 32px;
+    font-weight: 700;
+  }
+
+  &__line {
+    margin-top: 30px;
+    height: 2px;
+    background-color: $yellow;
+  }
+
+  &__wrapper-btn {
+    display: flex;
+    gap: 10px;
+  }
+  &__btn {
+    width: 152px;
+    height: 60px;
+    border-top: none;
+  }
+
+  &__wrapper {
+    margin-top: 82px;
+  }
+
+  /* изображения внутри слайдов */
+  .swiper-slide img {
+    width: 100%;
+    display: block;
+  }
+
+  &__controls {
+    margin-top: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* компактная группа по центру */
+    gap: 24px;
+    width: max-content; /* не растягиваемся на всю строку */
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  &__pagination {
+    position: static !important; /* отменяем возможный absolute у swiper */
+    width: auto !important; /* критично: не 100% */
+    flex: 0 0 auto; /* не растём */
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .swiper-pagination-bullet {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: #34363a; /* тёмно-серые неактивные */
+    opacity: 1;
+  }
+
+  .swiper-pagination-bullet-active {
+    background-color: $yellow;
+  }
+
+  /* Круглые кнопки */
+  .btn-circle {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    border: 2px solid $yellow;
+    background: transparent;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+  .btn-circle:hover {
+    transform: scale(1.05);
+  }
+  .btn-circle:active {
+    transform: scale(0.98);
+  }
+
+  .results__arrow {
+    width: 42px;
+    height: auto;
+    display: block;
+  }
+  .results__next .results__arrow {
+    transform: rotate(180deg);
+  }
+}
