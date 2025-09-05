@@ -1,0 +1,107 @@
+@use "/src/sass/base/variables.scss" as *;
+.stages {
+  padding: 0 0 111px 0;
+  background-color: $yellow;
+  &__subtitle {
+    color: $black;
+    font-size: 32px;
+    font-weight: 700;
+  }
+  &__txt {
+    margin-top: 20px;
+    color: $black;
+    width: 608px;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 30px; /* 166.667% */
+    letter-spacing: 0.18px;
+    span {
+      color: $white;
+    }
+  }
+  &__wrapper-txt {
+    margin-top: 145px;
+  }
+  &__wrapper {
+    display: flex;
+    justify-content: space-between;
+    // align-items: center;
+    gap: 116px;
+  }
+  &__wrapper-check {
+    margin-top: 115px;
+    display: flex;
+    justify-content: space-between;
+    gap: 58px;
+
+    .subtitle-h3 {
+      color: $black;
+      margin-top: 32px;
+      text-align: center;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 25px; /* 156.25% */
+      letter-spacing: 0.16px;
+    }
+    .dscr {
+      color: $black;
+      text-align: center;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 25px; /* 156.25% */
+      width: 221px;
+    }
+    .line {
+      height: 2.5px;
+      width: 76px;
+      background-color: $white;
+    }
+  }
+  .wrapper__box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .Registration,
+  .Check-in {
+    &::after {
+      position: relative;
+      bottom: 82.5px;
+      right: -139px;
+      content: "";
+      display: block;
+      height: 2.5px;
+      width: 76px;
+      background-color: $white;
+    }
+  }
+  &__btn {
+    margin: 28px 247px 111px 932px;
+    display: inline-flex;
+    width: 341px;
+    height: 60px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    color: $black;
+    font-size: 16px;
+    font-weight: 600;
+
+    border: none;
+    outline: none;
+    cursor: pointer;
+
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+    box-shadow: 0 6px 0 rgba(0, 0, 0, 0.18);
+
+    &:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 rgba(0, 0, 0, 0.18);
+    }
+  }
+}
