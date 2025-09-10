@@ -1,0 +1,124 @@
+@use "/src/sass/base/variables.scss" as *;
+.registration {
+  padding: 505px 200px 0 1068px;
+  background: url(/src/img/bg/BG__footer.png) center/cover no-repeat;
+  min-height: 1324px;
+  &__registered {
+    text-align: center;
+    color: $white;
+    font-size: 32px;
+    font-weight: 700;
+  }
+  &__timer {
+    text-align: center;
+    margin-top: 5px;
+    color: $white;
+    font-size: 25px;
+    font-weight: 700;
+  }
+
+  .reg-table {
+    margin-top: 10px;
+
+    display: grid;
+    grid-template-columns: 55px 1fr; /* № | команда */
+    grid-template-rows: 55px; /* высота шапки */
+    grid-auto-rows: 55px; /* высота остальных строк */
+    gap: 2px; /* толщина линий */
+    background: #f2a008; /* цвет линий + внешней рамки */
+    padding: 2px; /* внешняя рамка */
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  /* Все ячейки */
+  .reg-table > * {
+    background: #2f3238; /* тёмный фон строки */
+    color: #fff;
+    display: flex;
+    align-items: center; /* по центру по вертикали */
+    padding: 0 24px;
+    font-size: 20px;
+    font-weight: 500;
+  }
+
+  /* Шапка */
+  .reg-table .head {
+    background: #f2a008; /* жёлтая полоса */
+    color: #111;
+    font-weight: 700;
+  }
+
+  /* Левая колонка с номерами */
+  .reg-table .num {
+    justify-content: center; /* центр по горизонтали */
+    padding: 0 12px;
+  }
+
+  /* Правая колонка: флаг + имя */
+  .reg-table .team {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .reg-table .flag {
+    width: 24px;
+    height: 16px;
+    object-fit: cover;
+    border-radius: 2px;
+  }
+  &__nav {
+    ul {
+      margin-top: 56px;
+      padding: 0 73px;
+      list-style: none;
+      display: flex;
+      justify-content: space-around;
+      gap: 126px;
+      a {
+        color: $white;
+        font-size: 20px;
+        text-transform: uppercase;
+        font-weight: 700;
+      }
+    }
+  }
+}
+@media screen and (max-width: 1800px) {
+  .registration {
+    padding: 505px 200px 0 524px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .registration {
+    padding: 40px 0;
+    min-height: 0;
+    &__wrapper {
+      width: 600px;
+      display: block;
+      margin: 0 auto;
+    }
+  }
+}
+@media screen and (max-width: 375px) {
+  .registration {
+    &__registered {
+      font-size: 20px;
+      font-weight: 700;
+    }
+    &__timer {
+      font-size: 18px;
+    }
+    &__wrapper {
+      width: 300px;
+    }
+    &__nav {
+      ul {
+        margin-top: 26px;
+        padding: 0 10px;
+        gap: 26px;
+      }
+    }
+  }
+}

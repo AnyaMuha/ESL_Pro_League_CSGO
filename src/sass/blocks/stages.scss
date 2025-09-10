@@ -25,13 +25,14 @@
   }
   &__wrapper {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
-    // align-items: center;
     gap: 116px;
   }
   &__wrapper-check {
     margin-top: 115px;
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     gap: 58px;
 
@@ -62,6 +63,7 @@
   }
   .wrapper__box {
     display: flex;
+    flex-wrap: wrap;
     flex-direction: column;
     align-items: center;
   }
@@ -102,6 +104,119 @@
     &:active {
       transform: translateY(2px);
       box-shadow: 0 2px 0 rgba(0, 0, 0, 0.18);
+    }
+  }
+}
+
+@media screen and (max-width: 1440px) {
+  .stages {
+    padding: 0 0 40px 0;
+    &__txt {
+      width: 980px;
+    }
+    &__wrapper-txt {
+      width: 1120px;
+    }
+
+    &__wrapper {
+      gap: 40px;
+      justify-content: center;
+    }
+    &__wrapper-check {
+      margin-top: 40px;
+      justify-content: space-between;
+      gap: 228px;
+    }
+
+    .Registration,
+    .Check-in {
+      &::after {
+        width: 140px;
+        right: -218px;
+      }
+    }
+    &__btn {
+      display: flex;
+      margin: 40px auto 0;
+      width: 300px;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .stages {
+    padding: 0 0 40px 0;
+    &__wrapper-txt {
+      margin-top: 40px;
+    }
+    h2 {
+      text-align: center;
+    }
+    &__wrapper {
+      gap: 40px;
+    }
+    &__wrapper-txt {
+      width: 650px;
+    }
+    &__txt {
+      width: auto;
+      text-align: center;
+    }
+    &__wrapper-check {
+      margin-top: 40px;
+      justify-content: space-between;
+      gap: 10px;
+      .dscr {
+        width: 200px;
+      }
+    }
+
+    .Registration,
+    .Check-in {
+      &::after {
+        width: 40px;
+        right: -106px;
+      }
+    }
+    &__btn {
+      display: flex;
+      margin: 40px auto 0;
+      width: 300px;
+    }
+  }
+}
+@media screen and (max-width: 375px) {
+  .stages {
+    padding: 40px 0;
+
+    padding: 0 0 111px 0;
+
+    &__wrapper {
+      gap: 0;
+    }
+    &__btn {
+      display: flex;
+      margin: 40px auto 0;
+      width: 300px;
+    }
+    .Registration,
+    .Check-in {
+      &::after {
+        display: none;
+      }
+    }
+    &__wrapper-check {
+      margin-top: 40px;
+      justify-content: center;
+    }
+    &__wrapper-txt {
+      margin-top: 40px;
+      width: 300px;
+
+      .stages__txt {
+        width: 300px;
+        text-align: center;
+      }
     }
   }
 }

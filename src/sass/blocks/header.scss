@@ -46,7 +46,27 @@
     background-color: $yellow;
   }
 }
+@media screen and (max-width: 768px) {
+  .header {
+    &__wrapper {
+      width: 650px;
+    }
+    &__line {
+      width: 650px;
+    }
+  }
+}
 
+@media screen and (max-width: 375px) {
+  .header {
+    &__wrapper {
+      width: 300px;
+    }
+    &__line {
+      width: 300px;
+    }
+  }
+}
 .hero {
   max-width: 703px;
   margin-top: 161px;
@@ -83,6 +103,64 @@
     }
   }
 }
+/* убираем ширину 100% от Swiper и фиксируем центрирование */
+.hero__pagination.swiper-pagination-horizontal {
+  width: auto;
+  left: 50%;
+  bottom: 30px;
+}
+
+@media screen and (max-width: 1440px) {
+  .hero {
+    &__wrapper-btn {
+      margin-top: 90px;
+      flex-wrap: wrap;
+      justify-content: start;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .hero {
+    &__wrapper-btn {
+      margin-top: 50px;
+      flex-wrap: wrap;
+      justify-content: start;
+    }
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .hero__pagination.swiper-pagination-horizontal {
+    width: auto;
+    transform: translateX(-50%); /* вот это центрирует */
+    bottom: 30px;
+
+    .hero {
+      margin-top: 50px;
+      width: 300px;
+      &__title {
+        font-size: 27px;
+        text-align: center;
+      }
+      &__logo {
+        display: block;
+        margin: 0 auto;
+        width: 250px;
+      }
+      &__wrapper-btn {
+        margin-top: 100px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+    .hero__pagination.swiper-pagination-horizontal {
+      width: auto;
+      left: 50%;
+      bottom: 20px;
+    }
+  }
+}
 
 /* ===== SLIDER AS BACKGROUND ===== */
 .hero__slider {
@@ -114,11 +192,4 @@
   .swiper-pagination-bullet-active {
     background: $yellow;
   }
-}
-
-/* убираем ширину 100% от Swiper и фиксируем центрирование */
-.hero__pagination.swiper-pagination-horizontal {
-  width: auto;
-  left: 50%;
-  bottom: 30px;
 }

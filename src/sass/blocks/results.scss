@@ -1,7 +1,10 @@
 @use "/src/sass/base/variables.scss" as *;
 
 .results {
-  padding: 142px 0 50px;
+  .swiper-wrapper-mobile {
+    display: none;
+  }
+  padding: 142px 0 50px 0;
 
   &__subtitle {
     color: $white;
@@ -93,5 +96,31 @@
   }
   .results__next .results__arrow {
     transform: rotate(180deg);
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .results {
+    padding: 40px 0 50px 0;
+    &__wrapper {
+      margin-top: 40px;
+    }
+    &__wrapper-btn {
+      gap: 0;
+    }
+    &__btn {
+      width: 158px;
+    }
+
+    .swiper-wrapper,
+    .results__controls,
+    .hero__pagination.swiper-pagination-horizontal {
+      display: none;
+    }
+    .swiper-wrapper-mobile {
+      display: flex;
+      flex-wrap: wrap;
+      row-gap: 20px;
+    }
   }
 }

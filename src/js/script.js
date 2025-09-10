@@ -29,7 +29,7 @@ const resultsSwiper = new Swiper(".results__slider", {
   slidesPerView: 1,
   slidesPerGroup: 1,
   breakpoints: {
-    768: { slidesPerView: 2, slidesPerGroup: 2, spaceBetween: 16 },
+    768: { slidesPerView: 1, slidesPerGroup: 1, spaceBetween: 16 },
     1200: { slidesPerView: 4, slidesPerGroup: 4, spaceBetween: 39 },
     1920: { slidesPerView: 4, slidesPerGroup: 4, spaceBetween: 35 },
   },
